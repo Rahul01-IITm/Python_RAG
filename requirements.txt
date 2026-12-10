@@ -1,15 +1,17 @@
-# Core Framework
-langchain>=0.3.0
+# LangChain pieces used in main.py
 langchain-community>=0.3.0
-langchain-openai>=0.3.0
+langchain-text-splitters>=0.3.0
+langchain-huggingface>=0.1.0
+langchain-groq>=0.3.0
 
-# Vector Database and Search
+# PDF reading
+pypdf>=4.0.0
+
+# Vector database
 faiss-cpu>=1.8.0
 
-# Local Embeddings (Sentence Transformers)
+# Local embeddings
 sentence-transformers>=3.0.0
-torch>=2.0.0
 
-# Utilities
-openai>=1.40.0
-tiktoken
+# Reads the .env file
+python-dotenv>=1.0.0
