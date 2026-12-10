@@ -1,2 +1,11 @@
-.env
+# Secrets (the "*" also catches accidental names like ".env " with a space)
+.env*
+!.env.example
+
+# Python
 venv/
+.venv/
+__pycache__/
+
+# Generated vector index
+faiss_index/
